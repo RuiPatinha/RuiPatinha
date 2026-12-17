@@ -53,6 +53,10 @@ Before code, I studied Biology and Geology at the Universidade de Aveiro and tau
 A management platform for youth football academies: teams, players, training, matches and parent portals, with roles for directors, coaches, medical staff, players and parents.
 `Java` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Flyway` `Testcontainers` `Swagger`
 
+### [M3GAN Guardian](https://github.com/RuiPatinha/Megan-Guardian) · *team final project*
+A family safety app that helps parents follow their children's locations, routines and journeys, with safe zones, arrival detection, delay alerts and SOS notifications. Built by a team of five at the Code for All_ bootcamp; I built the safe zones back end (model, service and REST endpoints).
+`Java` `Spring Boot` `REST API` `JavaScript` `Leaflet`
+
 ### [Wildfire & ecosystem simulation](https://github.com/RuiPatinha/2D-ecosystem-wildfire-simulation)
 A JavaFX simulation of wildfire spreading through a 2D world where rabbits, wolves and eagles hunt, flee and reproduce. It joins the ecology I studied with the object-oriented design I learned.
 `Java` `JavaFX` `OOP`
@@ -66,7 +70,7 @@ My personal website, built from scratch with plain HTML, CSS and JavaScript. New
 `JavaScript` `HTML` `CSS` `GitHub Pages`
 
 ### Code for All_ bootcamp projects
-JavaBank (Spring MVC, REST API and an AI assistant), a full-stack final project, a multi-client TCP chat server, a web server written from scratch, a team-built 2D game and more. I'm moving them to GitHub now. Until then, they're described on my [portfolio](https://ruipatinha.github.io/code-for-all.html).
+JavaBank (Spring MVC, REST API and an AI assistant), a multi-client TCP chat server, a web server written from scratch, a team-built 2D game and more. I'm moving them to GitHub now. Until then, they're described on my [portfolio](https://ruipatinha.github.io/code-for-all.html).
 
 ---
 
