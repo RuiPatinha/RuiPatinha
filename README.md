@@ -53,8 +53,8 @@ Before code, I studied Biology and Geology at the Universidade de Aveiro and tau
 A management platform for youth football academies: teams, players, training, matches and parent portals, with roles for directors, coaches, medical staff, players and parents.
 `Java` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Flyway` `Testcontainers` `Swagger`
 
-### [M3GAN Guardian](https://github.com/RuiPatinha/Megan-Guardian) · *team final project*
-A family safety app that helps parents follow their children's locations, routines and journeys, with safe zones, arrival detection, delay alerts and SOS notifications. Built by a team of five at the Code for All_ bootcamp; I built the safe zones back end (model, service and REST endpoints).
+### [M3GAN Guardian](https://github.com/RuiPatinha/Megan-Guardian) · *team final project, now in progress*
+A family safety app that helps parents follow their children's locations, routines and journeys, with safe zones, arrival detection, delay alerts and SOS notifications. Built by a team of five as our Code for All_ final project; I built the safe zones back end (model, service and REST endpoints). I'm now improving my own copy: a PostgreSQL database, login with Spring Security and real phone locations.
 `Java` `Spring Boot` `REST API` `JavaScript` `Leaflet`
 
 ### [Wildfire & ecosystem simulation](https://github.com/RuiPatinha/2D-ecosystem-wildfire-simulation)
@@ -77,7 +77,7 @@ JavaBank (Spring MVC, REST API and an AI assistant), a multi-client TCP chat ser
 ## Right now
 
 - Looking for my **first role as a software developer**: back end, full-stack or something new
-- Building the **Youth football club manager**
+- Building the **Youth football club manager** and improving **M3GAN Guardian**
 - Learning **Spring Boot** and **Docker**
 
 Languages: Portuguese (native) · English (C1) · Spanish (A2)
